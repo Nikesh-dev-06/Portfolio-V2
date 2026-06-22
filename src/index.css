@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    @apply bg-white text-neutral-900;
+    @apply dark:bg-black dark:text-white;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  * {
+    @apply border-neutral-200 dark:border-neutral-800;
+  }
+}
+
+@layer utilities {
+  .section-pad {
+    @apply py-20 px-6 md:px-12 lg:px-24;
+  }
+
+  .text-secondary {
+    @apply text-neutral-500 dark:text-[#B0B0B0];
+  }
+
+  .bg-secondary {
+    @apply bg-[#F8F8F8] dark:bg-[#0A0A0A];
+  }
+
+  .card-base {
+    @apply bg-[#F8F8F8] dark:bg-[#0A0A0A] border border-neutral-200 dark:border-neutral-800 rounded-sm;
+  }
+
+  .accent {
+    @apply text-[#DC143C];
+  }
+
+  .accent-border {
+    @apply border-[#DC143C];
+  }
+
+  /* Firefox */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #DC143C transparent;
+}
+
+/* Chrome, Edge, Brave */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #ff365f 0%,
+    #DC143C 50%,
+    #8b0e28 100%
+  );
+
+  border-radius: 999px;
+  border: 1px solid rgba(220, 20, 60, 0.2);
+
+  box-shadow:
+    0 0 8px rgba(220, 20, 60, 0.4),
+    0 0 16px rgba(220, 20, 60, 0.15);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  box-shadow:
+    0 0 12px rgba(220, 20, 60, 0.6),
+    0 0 24px rgba(220, 20, 60, 0.25);
+}
+  /* .hero-glow {
+  position: absolute;
+  right: 10%;
+  top: 30%;
+  width: 300px;
+  height: 300px;
+  background: rgba(220,20,60,0.15);
+  filter: blur(120px);
+  border-radius: 50%;
+}
+
+.stars-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, white, transparent),
+    radial-gradient(2px 2px at 120px 80px, white, transparent),
+    radial-gradient(1px 1px at 220px 150px, white, transparent),
+    radial-gradient(2px 2px at 350px 250px, white, transparent),
+    radial-gradient(1px 1px at 500px 100px, white, transparent);
+  background-repeat: repeat;
+  background-size: 600px 600px;
+  opacity: 0.15;
+} */
+
+
+
+}
